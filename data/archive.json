@@ -4717,5 +4717,219 @@
         "url": "https://api.exchange.coinbase.com/products/LINK-USD/candles?start=2026-11-28T00%3A00%3A00Z&end=2026-11-29T00%3A00%3A00Z&granularity=86400"
       }
     ]
+  },
+  "2026-11-30": {
+    "dateString": "Monday, November 30, 2026",
+    "editionNumber": "111",
+    "kind": "daily",
+    "generatedAt": "2026-11-30T17:41:05Z",
+    "timezone": "America/Toronto",
+    "postPath": "posts/2026-11-30.md",
+    "tokens": [
+      {
+        "name": "Chainlink (LINK)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange LINK-USD closed at $9.14, +1.22% from its UTC open. The session traded between $8.96 and $9.37 on 539,942.79 LINK of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $8.96 to $9.37 range.",
+        "source": {
+          "label": "Coinbase Exchange LINK-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/LINK-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "LINK-USD",
+          "open": 9.034,
+          "high": 9.365,
+          "low": 8.958,
+          "close": 9.144,
+          "baseVolume": 539942.79,
+          "changePct": 1.217622315696243,
+          "windowStart": "2026-11-29T00:00:00Z",
+          "windowEnd": "2026-11-30T00:00:00Z"
+        }
+      },
+      {
+        "name": "Solana (SOL)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange SOL-USD closed at $71.31, +1.21% from its UTC open. The session traded between $69.05 and $72.80 on 806,650.03 SOL of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $69.05 to $72.80 range.",
+        "source": {
+          "label": "Coinbase Exchange SOL-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "SOL-USD",
+          "open": 70.46,
+          "high": 72.8,
+          "low": 69.05,
+          "close": 71.31,
+          "baseVolume": 806650.028286,
+          "changePct": 1.2063582174283383,
+          "windowStart": "2026-11-29T00:00:00Z",
+          "windowEnd": "2026-11-30T00:00:00Z"
+        }
+      },
+      {
+        "name": "Bitcoin (BTC)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange BTC-USD closed at $59,938.80, +1.05% from its UTC open. The session traded between $58,179.11 and $60,927.99 on 7,033.78 BTC of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $58,179.11 to $60,927.99 range.",
+        "source": {
+          "label": "Coinbase Exchange BTC-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "BTC-USD",
+          "open": 59315.85,
+          "high": 60927.99,
+          "low": 58179.11,
+          "close": 59938.8,
+          "baseVolume": 7033.78305076,
+          "changePct": 1.0502251927604567,
+          "windowStart": "2026-11-29T00:00:00Z",
+          "windowEnd": "2026-11-30T00:00:00Z"
+        }
+      },
+      {
+        "name": "Ethereum (ETH)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange ETH-USD closed at $1,654.54, +0.52% from its UTC open. The session traded between $1,601.01 and $1,679.23 on 95,139.94 ETH of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $1,601.01 to $1,679.23 range.",
+        "source": {
+          "label": "Coinbase Exchange ETH-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "ETH-USD",
+          "open": 1645.92,
+          "high": 1679.23,
+          "low": 1601.01,
+          "close": 1654.54,
+          "baseVolume": 95139.93744062,
+          "changePct": 0.5237192573150473,
+          "windowStart": "2026-11-29T00:00:00Z",
+          "windowEnd": "2026-11-30T00:00:00Z"
+        }
+      },
+      {
+        "name": "Avalanche (AVAX)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange AVAX-USD closed at $6.39, -1.15% from its UTC open. The session traded between $6.24 and $6.56 on 469,970.09 AVAX of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $6.24 to $6.56 range.",
+        "source": {
+          "label": "Coinbase Exchange AVAX-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/AVAX-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "AVAX-USD",
+          "open": 6.46,
+          "high": 6.557,
+          "low": 6.243,
+          "close": 6.386,
+          "baseVolume": 469970.08512731,
+          "changePct": -1.1455108359133104,
+          "windowStart": "2026-11-29T00:00:00Z",
+          "windowEnd": "2026-11-30T00:00:00Z"
+        }
+      }
+    ],
+    "nfts": [],
+    "nftStatus": "No verified collection-level mint, sales or ownership feed was available for this edition.",
+    "gamePlan": [
+      {
+        "step": "Read the completed session",
+        "desc": "UTC session 2026-11-29. 5 of 5 tracked USD pairs had verified daily candles. The watchlist ranks the tracked pairs by open-to-close percentage change."
+      }
+    ],
+    "watchOut": [
+      {
+        "title": "Coverage and interpretation",
+        "warning": "Each candle represents one USD spot market. Wallet attribution, holder concentration, CEX net flows and broader market volume are unavailable."
+      }
+    ],
+    "news": [
+      {
+        "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+        "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-11-30T17:12:32Z"
+      },
+      {
+        "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
+        "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T17:02:15Z"
+      },
+      {
+        "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
+        "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T16:50:00Z"
+      },
+      {
+        "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+        "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T16:47:12Z"
+      },
+      {
+        "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
+        "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+        "source": "CoinDesk",
+        "publishedAt": "2026-11-30T15:53:47Z"
+      }
+    ],
+    "newsStatus": "Headlines published in the 24 hours before generation.",
+    "sources": [
+      {
+        "label": "Coinbase Exchange LINK-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/LINK-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+      },
+      {
+        "label": "Coinbase Exchange SOL-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+      },
+      {
+        "label": "Coinbase Exchange BTC-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+      },
+      {
+        "label": "Coinbase Exchange ETH-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+      },
+      {
+        "label": "Coinbase Exchange AVAX-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/AVAX-USD/candles?start=2026-11-29T00%3A00%3A00Z&end=2026-11-30T00%3A00%3A00Z&granularity=86400"
+      }
+    ]
   }
 }
