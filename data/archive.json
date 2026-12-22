@@ -9211,5 +9211,219 @@
         "url": "https://api.exchange.coinbase.com/products/AVAX-USD/candles?start=2026-12-20T00%3A00%3A00Z&end=2026-12-21T00%3A00%3A00Z&granularity=86400"
       }
     ]
+  },
+  "2026-12-22": {
+    "dateString": "Tuesday, December 22, 2026",
+    "editionNumber": "132",
+    "kind": "daily",
+    "generatedAt": "2026-12-22T13:07:51Z",
+    "timezone": "America/Toronto",
+    "postPath": "posts/2026-12-22.md",
+    "tokens": [
+      {
+        "name": "Chainlink (LINK)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange LINK-USD closed at $7.69, -2.11% from its UTC open. The session traded between $7.56 and $7.88 on 417,535.36 LINK of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $7.56 to $7.88 range.",
+        "source": {
+          "label": "Coinbase Exchange LINK-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/LINK-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "LINK-USD",
+          "open": 7.856,
+          "high": 7.881,
+          "low": 7.56,
+          "close": 7.69,
+          "baseVolume": 417535.36,
+          "changePct": -2.113034623217913,
+          "windowStart": "2026-12-21T00:00:00Z",
+          "windowEnd": "2026-12-22T00:00:00Z"
+        }
+      },
+      {
+        "name": "Solana (SOL)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange SOL-USD closed at $57.98, -2.46% from its UTC open. The session traded between $56.55 and $59.48 on 893,790.87 SOL of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $56.55 to $59.48 range.",
+        "source": {
+          "label": "Coinbase Exchange SOL-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "SOL-USD",
+          "open": 59.44,
+          "high": 59.48,
+          "low": 56.55,
+          "close": 57.98,
+          "baseVolume": 893790.87304712,
+          "changePct": -2.4562584118438813,
+          "windowStart": "2026-12-21T00:00:00Z",
+          "windowEnd": "2026-12-22T00:00:00Z"
+        }
+      },
+      {
+        "name": "Bitcoin (BTC)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange BTC-USD closed at $44,995.99, -3.03% from its UTC open. The session traded between $44,424.52 and $46,435.86 on 11,682.12 BTC of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $44,424.52 to $46,435.86 range.",
+        "source": {
+          "label": "Coinbase Exchange BTC-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "BTC-USD",
+          "open": 46402.86,
+          "high": 46435.86,
+          "low": 44424.52,
+          "close": 44995.99,
+          "baseVolume": 11682.122507,
+          "changePct": -3.0318605361824735,
+          "windowStart": "2026-12-21T00:00:00Z",
+          "windowEnd": "2026-12-22T00:00:00Z"
+        }
+      },
+      {
+        "name": "Ethereum (ETH)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange ETH-USD closed at $1,485.79, -3.53% from its UTC open. The session traded between $1,457.00 and $1,541.63 on 135,788.68 ETH of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $1,457.00 to $1,541.63 range.",
+        "source": {
+          "label": "Coinbase Exchange ETH-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "ETH-USD",
+          "open": 1540.15,
+          "high": 1541.63,
+          "low": 1457.0,
+          "close": 1485.79,
+          "baseVolume": 135788.67905748,
+          "changePct": -3.5295263448365533,
+          "windowStart": "2026-12-21T00:00:00Z",
+          "windowEnd": "2026-12-22T00:00:00Z"
+        }
+      },
+      {
+        "name": "Avalanche (AVAX)",
+        "chain": null,
+        "stage": null,
+        "narrative": "Coinbase Exchange AVAX-USD closed at $5.73, -4.08% from its UTC open. The session traded between $5.67 and $5.98 on 311,405.10 AVAX of spot volume.",
+        "footprint": {
+          "accumulation": null,
+          "concentration": null
+        },
+        "watch": "Compare the next completed daily close with the observed $5.67 to $5.98 range.",
+        "source": {
+          "label": "Coinbase Exchange AVAX-USD daily candle",
+          "url": "https://api.exchange.coinbase.com/products/AVAX-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+        },
+        "market": {
+          "venue": "Coinbase Exchange",
+          "product": "AVAX-USD",
+          "open": 5.974,
+          "high": 5.98,
+          "low": 5.674,
+          "close": 5.73,
+          "baseVolume": 311405.09633779,
+          "changePct": -4.08436558419819,
+          "windowStart": "2026-12-21T00:00:00Z",
+          "windowEnd": "2026-12-22T00:00:00Z"
+        }
+      }
+    ],
+    "nfts": [],
+    "nftStatus": "No verified collection-level mint, sales or ownership feed was available for this edition.",
+    "gamePlan": [
+      {
+        "step": "Read the completed session",
+        "desc": "UTC session 2026-12-21. 5 of 5 tracked USD pairs had verified daily candles. The watchlist ranks the tracked pairs by open-to-close percentage change."
+      }
+    ],
+    "watchOut": [
+      {
+        "title": "Coverage and interpretation",
+        "warning": "Each candle represents one USD spot market. Wallet attribution, holder concentration, CEX net flows and broader market volume are unavailable."
+      }
+    ],
+    "news": [
+      {
+        "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+        "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-22T13:00:00Z"
+      },
+      {
+        "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+        "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-22T12:58:36Z"
+      },
+      {
+        "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+        "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+        "source": "CoinDesk",
+        "publishedAt": "2026-12-22T12:23:21Z"
+      },
+      {
+        "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+        "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-22T12:21:50Z"
+      },
+      {
+        "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+        "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "source": "Cointelegraph",
+        "publishedAt": "2026-12-22T12:01:57Z"
+      }
+    ],
+    "newsStatus": "Headlines published in the 24 hours before generation.",
+    "sources": [
+      {
+        "label": "Coinbase Exchange LINK-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/LINK-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+      },
+      {
+        "label": "Coinbase Exchange SOL-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/SOL-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+      },
+      {
+        "label": "Coinbase Exchange BTC-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+      },
+      {
+        "label": "Coinbase Exchange ETH-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+      },
+      {
+        "label": "Coinbase Exchange AVAX-USD daily candle",
+        "url": "https://api.exchange.coinbase.com/products/AVAX-USD/candles?start=2026-12-21T00%3A00%3A00Z&end=2026-12-22T00%3A00%3A00Z&granularity=86400"
+      }
+    ]
   }
 }
