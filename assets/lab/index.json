@@ -2332,6 +2332,50 @@
         "sha256": "eb39368c352e6b273ab8c8f7d3f969c48615b83016b59ade5c40b325a4e19afb",
         "rule": "momentum-60-v1"
       }
+    ],
+    "2026-12-29": [
+      {
+        "venue": "Binance USD-M",
+        "symbol": "BTCUSDT",
+        "file": "2026-12-29-binance-BTCUSDT.json.gz",
+        "sha256": "cdc1b199eecfd2c28be4a69e57868f5afaadb9f413cb69dc76df41893bf226bb",
+        "rule": "momentum-60-v1"
+      },
+      {
+        "venue": "Binance USD-M",
+        "symbol": "ETHUSDT",
+        "file": "2026-12-29-binance-ETHUSDT.json.gz",
+        "sha256": "a40e69ea1426919eaaa2c55daa1647cba984448798f18c83f343081c4b633cf6",
+        "rule": "momentum-60-v1"
+      },
+      {
+        "venue": "Binance USD-M",
+        "symbol": "SOLUSDT",
+        "file": "2026-12-29-binance-SOLUSDT.json.gz",
+        "sha256": "4236c7cc02c79325c10787ec33bd493aff42c969bb58d5525aee2cbb4f5f350f",
+        "rule": "momentum-60-v1"
+      },
+      {
+        "venue": "Bybit Linear",
+        "symbol": "BTCUSDT",
+        "file": "2026-12-29-bybit-BTCUSDT.json.gz",
+        "sha256": "ed6a1fd049aa220ecb99eb7fb34d47f4dfa6ecda478658c3dcbacdb27f161b6d",
+        "rule": "momentum-60-v1"
+      },
+      {
+        "venue": "Bybit Linear",
+        "symbol": "ETHUSDT",
+        "file": "2026-12-29-bybit-ETHUSDT.json.gz",
+        "sha256": "6aa31bd46a5aeb8780eb64283a08e0fb345ff73bbcd55f6852edc667b8c35646",
+        "rule": "momentum-60-v1"
+      },
+      {
+        "venue": "Bybit Linear",
+        "symbol": "SOLUSDT",
+        "file": "2026-12-29-bybit-SOLUSDT.json.gz",
+        "sha256": "61c89b5fe113afd6c3df65806f3cc52604a8543357c849de4413ac264b9304ab",
+        "rule": "momentum-60-v1"
+      }
     ]
   }
 }
